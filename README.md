@@ -1,18 +1,95 @@
-# Salesforce DX Project: Next Steps
+# 🏢 Real Estate Property Management System (Salesforce)
 
-Now that you’ve created a Salesforce DX project, what’s next? Here are some documentation resources to get you started.
+## 📌 Overview
 
-## How Do You Plan to Deploy Your Changes?
+This project is a Salesforce-based application designed to manage properties, tenants, lease agreements, vendors, and maintenance requests efficiently.
 
-Do you want to deploy a set of changes, or create a self-contained application? Choose a [development model](https://developer.salesforce.com/tools/vscode/en/user-guide/development-models).
+---
 
-## Configure Your Salesforce DX Project
+## 🚀 Features
 
-The `sfdx-project.json` file contains useful configuration information for your project. See [Salesforce DX Project Configuration](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_ws_config.htm) in the _Salesforce DX Developer Guide_ for details about this file.
+### 🏠 Property Management
 
-## Read All About It
+* Track property details (Name, Address, City, State, Rent, Status)
+* Upload property images
+* Filter properties by:
 
-- [Salesforce Extensions Documentation](https://developer.salesforce.com/tools/vscode/)
-- [Salesforce CLI Setup Guide](https://developer.salesforce.com/docs/atlas.en-us.sfdx_setup.meta/sfdx_setup/sfdx_setup_intro.htm)
-- [Salesforce DX Developer Guide](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_intro.htm)
-- [Salesforce CLI Command Reference](https://developer.salesforce.com/docs/atlas.en-us.sfdx_cli_reference.meta/sfdx_cli_reference/cli_reference.htm)
+  * Price
+  * Availability
+  * Furnishing Status
+
+### 👤 Tenant Management
+
+* Manage tenant details
+* Assign multiple properties to tenants
+* Auto-create task for lease agreement
+
+### 📄 Lease Agreement
+
+* Manage lease agreements
+* Track start and end dates
+* Automated email before expiry
+
+### 🔧 Maintenance Requests
+
+* Create maintenance requests
+* Auto-assign vendor using Flow
+* Track status:
+
+  * Open
+  * In Progress
+  * Completed
+  * Cancelled
+
+### 🧰 Vendor Management
+
+* Store vendor details
+* Assign vendors based on service type
+
+---
+
+## ⚙️ Technologies Used
+
+* Salesforce Lightning
+* Flow Builder (Automation)
+* Reports & Dashboards
+* Data Import Wizard
+* Git & GitHub
+
+---
+
+## 📊 Dashboard Includes
+
+* Lease agreements expiring in next 30 days
+* Maintenance requests by status
+* Occupancy rate
+
+---
+
+## 🔥 Key Highlights
+
+* Automated vendor assignment using Flow
+* Bulk data handling
+* Real-time dashboard insights
+* End-to-end CRM solution
+
+---
+
+## 📁 Project Structure
+
+* Custom Objects (Property, Tenant, Vendor, Maintenance Request)
+* Flows (Automation)
+* Reports & Dashboards
+* Data Import Files
+
+---
+
+## 👤 Author
+
+**Umesh Kumar**
+
+---
+
+## 📌 GitHub Repository
+
+https://github.com/Umesh1304/Real-Estate-Salesforce-Project
